@@ -6,14 +6,14 @@ const categories = [
   {
     id: 1,
     title: "Las Sagas",
-    icon: "../public/icons/sagas.png",
+    icon: "/icons/sagas.png",
     description: "Explora todas las sagas épicas de One Piece",
     goTo: "/pages/sagas/sagas",
   },
   {
     id: 2,
     title: "Las Frutas del Diablo",
-    icon: "../public/icons/frutasDiablo.png",
+    icon: " /icons/frutasDiablo.png",
     description: "Descubre los poderes místicos de las frutas",
     facts: [
       "Existen 3 tipos: Paramecia, Zoan y Logia",
@@ -25,7 +25,7 @@ const categories = [
   {
     id: 3,
     title: "Los Capítulos",
-    icon: "../public/icons/capitulos.png",
+    icon: " /icons/capitulos.png",
     description: "Más de 1000 capítulos de aventuras",
     facts: [
       "El manga comenzó su publicación en 1997",
@@ -36,7 +36,7 @@ const categories = [
   {
     id: 4,
     title: "Los Volúmenes",
-    icon: "../public/icons/capitulos.png",
+    icon: " /icons/capitulos.png",
     description: "Colecciona todos los tomos del manga",
     facts: [
       "Hay más de 100 volúmenes publicados",
@@ -47,7 +47,7 @@ const categories = [
   {
     id: 5,
     title: "Los Episodios",
-    icon: "../public/icons/episodios.png",
+    icon: " /icons/episodios.png",
     description: "Revive cada episodio del anime",
     facts: [
       "El anime comenzó en 1999 y sigue en emisión",
@@ -58,7 +58,7 @@ const categories = [
   {
     id: 6,
     title: "Los Personajes",
-    icon: "../public/icons/personajes.png",
+    icon: " /icons/personajes.png",
     description: "Conoce a la tripulación y sus enemigos",
     facts: [
       "Monkey D. Luffy es el protagonista y capitán",
@@ -69,7 +69,7 @@ const categories = [
   {
     id: 7,
     title: "Las Espadas",
-    icon: "../public/icons/espadas.png",
+    icon: " /icons/espadas.png",
     description: "Las armas legendarias del mundo pirata",
     facts: [
       "Existen espadas de grado Supremo, Grande y Hábil",
@@ -80,7 +80,7 @@ const categories = [
   {
     id: 8,
     title: "Los Barcos",
-    icon: "../public/icons/embarcaciones.png",
+    icon: " /icons/embarcaciones.png",
     description: "Las embarcaciones que surcan el Grand Line",
     facts: [
       "El Thousand Sunny es el barco actual de los Mugiwaras",
@@ -91,7 +91,7 @@ const categories = [
   {
     id: 9,
     title: "Las Técnicas",
-    icon: "../public/icons/sagas.png",
+    icon: " /icons/sagas.png",
     description: "Movimientos y habilidades especiales",
     facts: [
       "El Haki tiene tres tipos: Observación, Armadura y Conquistador",
@@ -102,7 +102,7 @@ const categories = [
   {
     id: 10,
     title: "Las Tripulaciones",
-    icon: "../public/icons/tripulaciones.png",
+    icon: " /icons/tripulaciones.png",
     description: "Los grupos piratas del mundo de One Piece",
     facts: [
       "Los Yonko son los 4 piratas más poderosos",
@@ -113,7 +113,7 @@ const categories = [
   {
     id: 11,
     title: "Las Islas",
-    icon: "../public/icons/logPose.png",
+    icon: " /icons/logPose.png",
     description: "Lugares míticos y misteriosos",
     facts: [
       "Laugh Tale es la isla final donde está el One Piece",
@@ -124,7 +124,7 @@ const categories = [
   {
     id: 12,
     title: "Las Recompensas",
-    icon: "../public/icons/sagas.png",
+    icon: " /icons/sagas.png",
     description: "Los precios por las cabezas de los piratas",
     facts: [
       "La recompensa de Luffy es de 3.000.000.000 de berries",
