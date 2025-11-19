@@ -1,0 +1,22 @@
+:root {
+  --bright-amber: #ffd01f;
+  --bright-snow: #f9fafa;
+  --sky-blue-light: #73bed9;
+  --cool-horizon: #48a2fc;
+  --intense-cherry: #ce0130;
+  --dark-bg: #1a1a2e;
+  --shadow-color: rgba(0, 0, 0, 0.2);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: var(--bright-snow);
+  color: #333;
+  line-height: 1.6;
+}

@@ -1,0 +1,114 @@
+{
+  "fruits": [
+    {
+      "name": "Gum-Gum Fruit",
+      "spanish_name": "Fruta Gomu Gomu",
+      "description": "Allows the user to stretch his body as if made of rubber. The user becomes immune to bludgeoning weapons.",
+      "description_es": "Permite al usuario estirar su cuerpo como si fuera de goma. El usuario se vuelve resistente a ataques contundentes.",
+      "user": "Monkey D. Luffy"
+    },
+    {
+      "name": "Fruit of Fragmentation",
+      "spanish_name": "Fruta Parte Parte",
+      "description": "Allows you to separate your body into several parts and levitate them. The parts can fly in an area 200 meters in diameter around the feet. The feet, on the other hand, cannot levitate (although they can walk). This power makes the user immune to sharp weapons. Any part of the user will nevertheless remain sensitive to the pain felt by other detached body parts.",
+      "description_es": "Permite al usuario separar su cuerpo en varias partes y hacerlas levitar. Las partes pueden volar en un radio amplio alrededor del cuerpo, aunque los pies no pueden levitar (sí pueden caminar). Este poder protege frente a armas cortantes, pero las partes separadas siguen sintiendo el dolor que sufren las demás.",
+      "user": "Buggy el Payaso"
+    },
+    {
+      "name": "Fruit Glisse-Glisse",
+      "spanish_name": "Fruta Suave-Suave",
+      "description": "Allows the user to make his body extremely smooth and slippery. It's impossible to grab or hit the user because everything slips.",
+      "description_es": "Permite al usuario volver su cuerpo extremadamente resbaladizo. Es muy difícil sujetarlo o acertarle golpes porque todo se desliza."
+    },
+    {
+      "name": "Kilo-Kilo Fruit",
+      "spanish_name": "Fruta Kilo-Kilo",
+      "description": "Allows the user to change their weight from 1 to 10,000 kilos without changing their size.",
+      "description_es": "Permite al usuario variar su peso desde 1 hasta 10.000 kilos sin cambiar su tamaño."
+    },
+    {
+      "name": "Fruit Boum-Boum",
+      "spanish_name": "Fruta Bomba Bomba",
+      "description": "Allows the user to blow up anything he touches or even a part of his own body, without suffering the explosion.",
+      "description_es": "Permite al usuario detonar cualquier cosa que toque —incluso partes de su propio cuerpo— sin resultar herido por la explosión."
+    },
+    {
+      "name": "Fruit Des Éclosions",
+      "spanish_name": "Fruta Flor-Flor",
+      "description": "Allows the user to generate any limb (leg, arm, head...) on any surface, whether living or not. Only the user's original body feels pain.",
+      "description_es": "Permite al usuario hacer brotar extremidades (brazos, piernas, cabezas...) en cualquier superficie, viva o inerte. Solo el cuerpo original siente dolor."
+    },
+    {
+      "name": "Clone-Clone Fruit",
+      "spanish_name": "Fruta Copia-Copia",
+      "description": "Allows the user to copy the appearance of anyone he has touched.",
+      "description_es": "Permite al usuario copiar la apariencia de cualquier persona que haya tocado."
+    },
+    {
+      "name": "Dice-Dice Fruit",
+      "spanish_name": "Fruta Dado-Dado",
+      "description": "Turns the user's body into steel blades.",
+      "description_es": "Convierte el cuerpo del usuario en cuchillas o láminas de acero."
+    },
+    {
+      "name": "Spin-Spin Fruit",
+      "spanish_name": "Fruta Giro-Giro",
+      "description": "Allows the user to transform any part of their body into a spinning top. They can also turn their legs into a drill to fly by spinning.",
+      "description_es": "Permite convertir cualquier parte del cuerpo en un objeto giratorio. También puede transformar las piernas en un taladro para desplazarse girando."
+    },
+    {
+      "name": "Spring-Spring Fruit",
+      "spanish_name": "Fruta Resorte-Resorte",
+      "description": "Allows the user to turn their legs into springs.",
+      "description_es": "Convierte las piernas del usuario en resortes, permitiendo grandes saltos y rebotes."
+    },
+    {
+      "name": "Bird-Bird Fruit (Falcon)",
+      "spanish_name": "Fruta Ave (Halcón)",
+      "description": "Allows the user to transform into a falcon or human-falcon hybrid.",
+      "description_es": "Permite transformarse en halcón o en una forma híbrida humano-halcón."
+    },
+    {
+      "name": "Fruit of the Glutton",
+      "spanish_name": "Fruta Come-Come",
+      "description": "Allows the user to eat anything and merge with what he eats.",
+      "description_es": "Permite al usuario comer y fusionarse con aquello que ingiere."
+    },
+    {
+      "name": "Human-Human Fruit",
+      "spanish_name": "Fruta Humano",
+      "description": "Allows the user to transform into a human or a human hybrid.",
+      "description_es": "Permite transformar el cuerpo en humano o en una forma híbrida humanoide."
+    },
+    {
+      "name": "Tremor-Tremor Fruit",
+      "spanish_name": "Fruta Terremoto",
+      "description": "Allows the user to generate vibrations powerful enough to cause earthquakes or seaquakes.",
+      "description_es": "Permite generar vibraciones tan potentes que pueden provocar terremotos o sacudidas marítimas."
+    },
+    {
+      "name": "Sand-Sand Fruit",
+      "spanish_name": "Fruta Arena-Arena",
+      "description": "Allows the user to control sand and transform into it. The user can dehydrate anything he touches.",
+      "description_es": "Permite controlar la arena y transformarse en ella. El usuario puede deshidratar lo que toca."
+    },
+    {
+      "name": "Pyro-Fruit",
+      "spanish_name": "Fruta Fuego-Fuego",
+      "description": "Allows the user to create, control, and transform into fire.",
+      "description_es": "Permite crear, controlar y transformarse en fuego."
+    },
+    {
+      "name": "Rumble-Rumble Fruit",
+      "spanish_name": "Fruta Trueno-Trueno",
+      "description": "Allows the user to become lightning and create or manipulate electricity.",
+      "description_es": "Permite al usuario convertirse en electricidad y manipular rayos."
+    },
+    {
+      "name": "Fruit of Darkness",
+      "spanish_name": "Fruta Oscuridad",
+      "description": "Allows the user to control darkness and gravity. The user can nullify other Devil Fruit powers upon touch.",
+      "description_es": "Permite controlar la oscuridad y ciertos efectos gravitatorios. El usuario puede anular poderes de otras frutas al tocarlos."
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+.contenedor-cards-frutas {
+  margin: 0 auto;
+  padding: 1.5rem;
+  display: flex;
+  gap: 5rem;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}

@@ -1,0 +1,23 @@
+.boton {
+  padding: 1rem 2rem;
+  box-shadow: 0 4px 12px var(--shadow-color);
+  background: white;
+  border-radius: 12px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  border: 3px solid transparent;
+
+  font-size: 1.2rem;
+
+
+  /* margin-bottom: 1rem; */
+
+
+}
+
+
+.boton:hover{
+ transform: translateY(-8px);
+  box-shadow: 0 8px 24px rgba(72, 162, 252, 0.3);
+  border-color: var(--cool-horizon);
+}
